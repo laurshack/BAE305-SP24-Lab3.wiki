@@ -12,7 +12,16 @@ The purpose of this lab is
 
 ### Objective: learn to use diodes, LEDS, and transistors in a basic current 
 
-## Laboratory Procedure
+## Design and Methods
+
+## Testing Description
+
+## Discussion
+
+## Results 
+
+## Conclusion
+
 
 ### Part 1 - LED Driving Circuits
 Circuit 1 - An LED directly connected to a switch
@@ -104,7 +113,7 @@ Circuit 5
 
 
 ## Discussion
-***Discussion Question 1:*** How does the current throught the LED compare between circuits 1 and 2? 
+***Discussion Question 1:*** How does the current through the LED compare between circuits 1 and 2? 
 >
 
 
@@ -116,9 +125,3 @@ Circuit 5
 ## Conclusion
 
 
-
-Or perhaps a nicer smaller, centered image like this (using html):
-
-<p align="center">
-  <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%>
-</p>
