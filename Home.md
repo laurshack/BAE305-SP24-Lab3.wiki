@@ -14,6 +14,14 @@ The purpose of this lab is
 
 ## Design and Methods
 
+### Part 1 - LED Driving Circuits
+#### Circuit 1 - An LED directly connected to a switch
+This circuit was constructed on a breadboard. Measurements for voltage were taken at each labeled arrow,
+ 
+![Lab3Cicuit1](https://github.com/laurshack/BAE305-SP24-Lab3/assets/130409872/a859f761-ee80-4d84-8a49-85f51a96f7fc)
+
+![Lab3Circuit2](https://github.com/laurshack/BAE305-SP24-Lab3/assets/130409872/13466f73-3eea-4116-aa23-9d7e69acc851)
+
 ## Testing Description
 
 ## Discussion
@@ -23,10 +31,7 @@ The purpose of this lab is
 ## Conclusion
 
 
-### Part 1 - LED Driving Circuits
-Circuit 1 - An LED directly connected to a switch
->
-1. 
+
 
 Circuit 2 - LED driven by a transistor with a fixed current
 
