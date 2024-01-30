@@ -8,39 +8,66 @@ Group members:
 Date: 2/1/2024
 
 ## Summary
-The purpose of this lab is
-
-### Objective: learn to use diodes, LEDS, and transistors in a basic current 
+The purpose of this lab was to familiarize students with diodes and transistors and how the real components behave differently from the ideal components that we see in class. In this lab we used a bipolar junction transistor (BJT) to demonstrate how current through the resistor effects gain, and how there is a voltage difference between the collector and emitter, which is ignored in an ideal transistor. We also used a light emitting diode (LED) to demonstrate how current flows through a diode. 
 
 ## Design and Methods
 
 ### Part 1 - LED Driving Circuits
 #### Circuit 1 - An LED directly connected to a switch
-This circuit was constructed on a breadboard. Measurements for voltage were taken at each labeled arrow,
+1. Construct the circuit below on a breadboard. 
  
 ![Lab3Cicuit1](https://github.com/laurshack/BAE305-SP24-Lab3/assets/130409872/a859f761-ee80-4d84-8a49-85f51a96f7fc)
 
+2. Measure the voltages at each labeled arrow with respect to ground. Take measurements with the switch both on and off. 
+3. Measure the voltages across each component. Take measurements with the switch both on and off. 
+4. Calculate the current through LED 1 with the switch both on and off. 
+
+#### Circuit 2 - LED driven by a transistor with a fixed current
+
+1. Construct the circuit below on a breadboard. 
+
 ![Lab3Circuit2](https://github.com/laurshack/BAE305-SP24-Lab3/assets/130409872/13466f73-3eea-4116-aa23-9d7e69acc851)
 
-## Testing Description
+2. Measure the voltages at each labeled arrow with respect to ground. Take measurements with the switch both on and off. 
+3. Measure the voltages across each component. Take measurements with the switch both on and off. 
+4. Calculate the currents through LED 1 and R2 with the switch both on and off. 
 
-## Discussion
+#### Circuit 3 - Controlling LED current using a transistor
 
-## Results 
+1. Construct the circuit below on a breadboard.
 
-## Conclusion
+![image](https://github.com/laurshack/BAE305-SP24-Lab3/assets/156240511/978b83d2-59da-47e7-ad7e-bf3ae67aa543)
+
+2. Turn the potentiometer(R3) until the LED is just barely visible. Record voltage level. 
+3. Measure the voltages at T1-T6 with respect to ground.
+4. Measure the voltages across each component.
+5. Turn the potentiometer until the LED has just reached its full brightness. Record voltage level. 
+6. Repeat steps 3 and 4 at the new bright voltage. 
+7. Calculate current across LED 1 and R1, and the gain across the transistor at both the dim and bright voltages.  
 
 
 
-
-Circuit 2 - LED driven by a transistor with a fixed current
-
-Circuit 3 - Controlling LED current using a transistor
 
 ### Part 2 - Motor Driving Circuit
 Circuit 4 - Turning motor on and off using a transistor
 
 Circuit 5 - Controlling motor current and speed using a transistor
+
+## Testing Description
+
+- Power Supply: Global Specialties 1403
+- Digital Multi-meter: Fluke 87
+- Function generator: BK Precision 4001A
+- Resistors: 2.2Ω, 270Ω, 1kΩ
+- LED (any type)
+- Sliding switch (from the Sparkfun inventor’s kit)
+- Electric motor (from the Sparkfun inventor's kit)
+- NTE 125 diode
+- 1kΩ trimmer potentiometer
+- TIP31C transistor
+
+
+
 
 ## Results
 
