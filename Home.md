@@ -14,7 +14,6 @@ The purpose of this lab was to familiarize students with diodes and transistors 
 
 - Power Supply: Global Specialties 1403
 - Digital Multi-meter: Fluke 87
-- Function generator: BK Precision 4001A
 - Resistors: 2.2Ω, 270Ω, 1kΩ
 - LED (any type)
 - Sliding switch (from the Sparkfun inventor’s kit)
