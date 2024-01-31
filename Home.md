@@ -10,6 +10,19 @@ Date: 2/1/2024
 ## Summary
 The purpose of this lab was to familiarize students with diodes and transistors and how the real components behave differently from the ideal components that we see in class. In this lab we used a bipolar junction transistor (BJT) to demonstrate how current through the resistor effects gain, and how there is a voltage difference between the collector and emitter, which is ignored in an ideal transistor. We also used a light emitting diode (LED) to demonstrate how current flows through a diode. 
 
+## Testing Description
+
+- Power Supply: Global Specialties 1403
+- Digital Multi-meter: Fluke 87
+- Function generator: BK Precision 4001A
+- Resistors: 2.2Ω, 270Ω, 1kΩ
+- LED (any type)
+- Sliding switch (from the Sparkfun inventor’s kit)
+- Electric motor (from the Sparkfun inventor's kit)
+- NTE 125 diode
+- 1kΩ trimmer potentiometer
+- TIP31C transistor
+
 ## Design and Methods
 
 ### Part 1 - LED Driving Circuits
@@ -45,28 +58,18 @@ The purpose of this lab was to familiarize students with diodes and transistors 
 6. Repeat steps 3 and 4 at the new bright voltage. 
 7. Calculate current across LED 1 and R1, and the gain across the transistor at both the dim and bright voltages.  
 
-
-
-
 ### Part 2 - Motor Driving Circuit
 Circuit 4 - Turning motor on and off using a transistor
 
+1. Construct the circuit below on a breadboard.
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab3/assets/156240511/240c4353-63f4-4685-907f-d2d7204e8c4f)
+
+2. Measure the voltages at each labeled arrow with respect to ground. Take measurements with the switch both on and off. 
+3. Measure the voltages across each component. Take measurements with the switch both on and off. 
+4. Calculate the currents through LED 1 and R2 with the switch both on and off. 
+
 Circuit 5 - Controlling motor current and speed using a transistor
-
-## Testing Description
-
-- Power Supply: Global Specialties 1403
-- Digital Multi-meter: Fluke 87
-- Function generator: BK Precision 4001A
-- Resistors: 2.2Ω, 270Ω, 1kΩ
-- LED (any type)
-- Sliding switch (from the Sparkfun inventor’s kit)
-- Electric motor (from the Sparkfun inventor's kit)
-- NTE 125 diode
-- 1kΩ trimmer potentiometer
-- TIP31C transistor
-
-
 
 
 ## Results
