@@ -171,5 +171,5 @@ The current through the LED is the same in both circuits. The current calculated
 
 
 ## Conclusion
-This lab taught us what a real transistor looks like in a circuit. 
+This lab introduced a new circuit component, the transistor to us. At the base-level, a transistor is described as being able to amplify or switch electrical signal
 
