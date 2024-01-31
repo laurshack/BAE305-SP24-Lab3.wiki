@@ -8,7 +8,7 @@ Group members:
 Date: 2/1/2024
 
 ## Summary
-The purpose of this lab was to familiarize students with diodes and transistors and how the real components behave differently from the ideal components that we see in class. In this lab we used a bipolar junction transistor (BJT) to demonstrate how current through the resistor effects gain, and how there is a voltage difference between the collector and emitter, which is ignored in an ideal transistor. We also used a light emitting diode (LED) to demonstrate how current flows through a diode. 
+The purpose of this lab was to familiarize students with diodes and transistors and how the real components behave differently from the ideal components that we see in class. In this lab we used a bipolar junction transistor (BJT) to demonstrate how current through the resistor effects gain, and how there is a voltage difference between the collector and emitter, which is ignored in an ideal transistor. We also used a light emitting diode (LED) to demonstrate how current flows through a diode when in a circuit with a transistor. 
 
 ## Testing Description
 
@@ -56,10 +56,12 @@ The purpose of this lab was to familiarize students with diodes and transistors 
 4. Measure the voltages across each component.
 5. Turn the potentiometer until the LED has just reached its full brightness. Record voltage level. 
 6. Repeat steps 3 and 4 at the new bright voltage. 
-7. Calculate current across LED 1 and R1, and the gain across the transistor at both the dim and bright voltages.  
+7. Use the potentiometer to pick 3 midpoint voltages between the dim and bright settings and record the voltages at points T2, T3, T5, and T6 for each. 
+8. Measure the voltages across each component at each midpoint. 
+9. Calculate current across LED 1 and R1, and the gain across the transistor at both the dim and bright voltages and at each midpoint.   
 
-### Part 2 - Motor Driving Circuit
-Circuit 4 - Turning motor on and off using a transistor
+### Part 2 - Motor Driving Circuit 
+#### Circuit 4 - Turning motor on and off using a transistor
 
 1. Construct the circuit below on a breadboard.
 
@@ -67,10 +69,22 @@ Circuit 4 - Turning motor on and off using a transistor
 
 2. Measure the voltages at each labeled arrow with respect to ground. Take measurements with the switch both on and off. 
 3. Measure the voltages across each component. Take measurements with the switch both on and off. 
-4. Calculate the currents through LED 1 and R2 with the switch both on and off. 
+4. Calculate the currents through M1 and R2 with the switch both on and off. 
 
-Circuit 5 - Controlling motor current and speed using a transistor
+#### Circuit 5 - Controlling motor current and speed using a transistor
 
+1. Construct the circuit below on a breadboard.
+
+![image](https://github.com/laurshack/BAE305-SP24-Lab3/assets/156240511/0ca0e695-96c2-4136-acbe-876b6d0d7352)
+
+2. Turn the potentiometer(R3) until the motor just barely starts to move. Record voltage level. 
+3. Measure the voltages at T1-T6 with respect to ground.
+4. Measure the voltages across each component.
+5. Turn the potentiometer until the motor has just reached its full speed. Record voltage level. 
+6. Repeat steps 3 and 4 at the new fast voltage. 
+7. Use the potentiometer to pick 3 midpoint voltages between the slow and fast settings and record the voltages at points T2, T3, T5, and T6 for each. 
+8. Measure the voltages across each component at each midpoint. 
+9. Calculate current across M1 and R1, and the gain across the transistor at both the slow and fast voltages. 
 
 ## Results
 
@@ -121,7 +135,7 @@ Circuit 2
 
 Circuit 3
 | Test Point | Voltage (Dim LED) | Voltage (Bright LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Midpoint 3) | 
-|:----------:|:-------------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
+|:--------------:|:-------------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
 |     T1     | 4.999V     | 4.997V   |          
 |     T2     | 4.864V     | 2.026V   | 
 |     T3     | 3.228V     | 0.149V   | 
@@ -137,26 +151,25 @@ Circuit 3
 |       | **Current Through (Dim LED)** | **Current Through (Bright LED)** | **Current Through (Midpoint 1)** | **Current Through (Midpoint 2)** |**Current Through (Midpoint 3)** |
 |  LED1 |   0.55 mA                     |   10.86mA                        |
 |  R2   |   0.01 mA                     |   0.13mA                         |
-|  Gain |   
+|  Gain($I_{LED 1}/I_{R2}$)   |   55 | 83.54 |
 
 
 ### Part 2 - Motor Driving Circuits
-Circuit 4
->*ran out of time*
 
-Circuit 5
+> We did not have time to complete this section in class.
 
 
 ## Discussion
-***Discussion Question 1:*** How does the current through the LED compare between circuits 1 and 2? 
->
+#### ***Discussion Question 1:*** How does the current through the LED compare between circuits 1 and 2? 
+
+The current through the LED is the same in both circuits. The current calculated is 11.25mA with the switch on, and 0.01mA with the switch off in both circuits 1 and 2. 
 
 
-***Discussion Question 2:*** The datasheet mentions a maximum voltage drop ($V_{CE}$) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. how does your measured $V_{CE}$ compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
+#### ***Discussion Question 2:*** The datasheet mentions a maximum voltage drop ($V_{CE}$) of 1.2V at saturation. We would like a much smaller value, such as the fraction of a volt that you measured in the first circuit across the switch, S1, when it is on. how does your measured $V_{CE}$ compare to the one listed in the datasheet? Do you think we are operating this transistor in the saturation region?
 > 
  
 
 
 ## Conclusion
-
+This lab taught us what a real transistor looks like in a circuit. 
 
