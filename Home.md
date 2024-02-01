@@ -151,7 +151,7 @@ Circuit 3
 |       | **Current Through (Dim LED)** | **Current Through (Bright LED)** | **Current Through (Midpoint 1)** | **Current Through (Midpoint 2)** |**Current Through (Midpoint 3)** |
 |  LED1 |   0.55 mA                     |   10.86mA                        |
 |  R2   |   0.01 mA                     |   0.13mA                         |
-|  Gain ($I_{LED 1}/I_{R2}$)   |   55 | 83.54 |
+|  Gain ($I_{C}/I_{B}$)   |   55 | 83.54 |
 
 
 ### Part 2 - Motor Driving Circuits
