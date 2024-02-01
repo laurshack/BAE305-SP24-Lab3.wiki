@@ -134,8 +134,8 @@ Circuit 2
 |  R2   |   4.33 mA                       |   0.01mA                         |
 
 Circuit 3
-| Test Point | Voltage (Dim LED) | Voltage (Bright LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Midpoint 3) | 
-|:--------------:|:-------------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
+| Test Point     | Voltage (Dim LED) | Voltage (Bright LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Midpoint 3) | 
+|:----------------:|:-------------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
 |     T1     | 4.999V     | 4.997V   |          
 |     T2     | 4.864V     | 2.026V   | 
 |     T3     | 3.228V     | 0.149V   | 
