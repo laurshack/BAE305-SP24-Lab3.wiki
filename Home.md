@@ -171,5 +171,5 @@ The current through the LED is the same in both circuits. The current calculated
 
 
 ## Conclusion
-This lab introduced a new circuit component, the transistor to us. At the base-level, a transistor is described as being able to amplify or switch electrical signal
+This lab introduced a new circuit component, the transistor to us. At the base level, a transistor is described as being able to amplify or switch electrical signals. Transistors are common in the field and basic knowledge of them will be helpful in the future. We also worked with a potentiometer for the first time, this component can be used to control voltage. In part one we compared two circuits, one with an LED in series with a switch, and a second which included an LED, a transistor, and a switch. When comparing these two circuits we were able to observe that the switch had the same effect on the LED regardless of the transistor's presence. For the second part of the lab, we constructed a circuit with an LED, a potentiometer, and a transistor. With this circuit, we collected data, we were supposed to observe the differences in voltage drops for multiple points but we ran out of time. Before the lab we also learned about saturation regions of transistors and what they would look like graphically and within a circuit.
 
