@@ -138,14 +138,14 @@ Circuit 3
 |:----------------:|:-------------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
 |     T1     | 4.999V     | 4.997V   |          
 |     T2     | 4.864V     | 2.026V   | 
-|     T3     | 3.228V     | 0.149V   | 
+|     T3 ($V_{CE}$)     | 3.228V     | 0.149V   | 
 |     T4     | 0V         | 0V       | 
 |     T5     | 0.547 V    | 0.628V   | 
 |     T6     | 0.555 V    | 0.743V   |  
 |            |            |          |
 |  **Component** | **Voltage Across (Dim LED)** | **Voltage Across (Bright LED)** | **Voltage Across (Midpoint 1)** | **Voltage Across (Midpoint 2)** | **Voltage Across (Midpoint 3)** | 
-|     R1         |   0.143V              |   2.962V                 |          
-|     LED1       |   1.635V              |   1.866V                 | 
+|     R1 ($I_{C}$)        |   0.143V              |   2.962V                 |          
+|     LED1 ($I_{B}$)       |   1.635V              |   1.866V                 | 
 |     R2         |   0.006V              |   0.114V                 |
 |                |                             |                |  
 |       | **Current Through (Dim LED)** | **Current Through (Bright LED)** | **Current Through (Midpoint 1)** | **Current Through (Midpoint 2)** |**Current Through (Midpoint 3)** |
