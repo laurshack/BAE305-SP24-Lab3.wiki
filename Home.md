@@ -29,7 +29,9 @@ The purpose of this lab was to familiarize students with diodes and transistors 
 #### Circuit 1 - An LED directly connected to a switch
 1. Construct the circuit below on a breadboard. 
  
-![Lab3Cicuit1](https://github.com/laurshack/BAE305-SP24-Lab3/assets/130409872/a859f761-ee80-4d84-8a49-85f51a96f7fc)
+| ![Lab3Cicuit1](https://github.com/laurshack/BAE305-SP24-Lab3/assets/130409872/a859f761-ee80-4d84-8a49-85f51a96f7fc) |
+| :--: |
+| *Figure 1* |
 
 2. Measure the voltages at each labeled arrow with respect to ground. Take measurements with the switch both on and off. 
 3. Measure the voltages across each component. Take measurements with the switch both on and off. 
@@ -39,7 +41,9 @@ The purpose of this lab was to familiarize students with diodes and transistors 
 
 1. Construct the circuit below on a breadboard. 
 
-![Lab3Circuit2](https://github.com/laurshack/BAE305-SP24-Lab3/assets/130409872/13466f73-3eea-4116-aa23-9d7e69acc851)
+| ![Lab3Circuit2](https://github.com/laurshack/BAE305-SP24-Lab3/assets/130409872/13466f73-3eea-4116-aa23-9d7e69acc851) |
+| :--: |
+| *Figure 2* |
 
 2. Measure the voltages at each labeled arrow with respect to ground. Take measurements with the switch both on and off. 
 3. Measure the voltages across each component. Take measurements with the switch both on and off. 
@@ -49,7 +53,9 @@ The purpose of this lab was to familiarize students with diodes and transistors 
 
 1. Construct the circuit below on a breadboard.
 
-![image](https://github.com/laurshack/BAE305-SP24-Lab3/assets/156240511/978b83d2-59da-47e7-ad7e-bf3ae67aa543)
+| ![image](https://github.com/laurshack/BAE305-SP24-Lab3/assets/156240511/978b83d2-59da-47e7-ad7e-bf3ae67aa543) |
+| :--: |
+| *Figure 3* |
 
 2. Turn the potentiometer(R3) until the LED is just barely visible. Record voltage level. 
 3. Measure the voltages at T1-T6 with respect to ground.
@@ -65,7 +71,9 @@ The purpose of this lab was to familiarize students with diodes and transistors 
 
 1. Construct the circuit below on a breadboard.
 
-![image](https://github.com/laurshack/BAE305-SP24-Lab3/assets/156240511/240c4353-63f4-4685-907f-d2d7204e8c4f)
+| ![image](https://github.com/laurshack/BAE305-SP24-Lab3/assets/156240511/240c4353-63f4-4685-907f-d2d7204e8c4f) |
+| :--: |
+| *Figure 4* |
 
 2. Measure the voltages at each labeled arrow with respect to ground. Take measurements with the switch both on and off. 
 3. Measure the voltages across each component. Take measurements with the switch both on and off. 
@@ -75,7 +83,9 @@ The purpose of this lab was to familiarize students with diodes and transistors 
 
 1. Construct the circuit below on a breadboard.
 
-![image](https://github.com/laurshack/BAE305-SP24-Lab3/assets/156240511/0ca0e695-96c2-4136-acbe-876b6d0d7352)
+|![image](https://github.com/laurshack/BAE305-SP24-Lab3/assets/156240511/0ca0e695-96c2-4136-acbe-876b6d0d7352)|
+| :--: |
+| *Figure 5* |
 
 2. Turn the potentiometer(R3) until the motor just barely starts to move. Record voltage level. 
 3. Measure the voltages at T1-T6 with respect to ground.
@@ -153,7 +163,10 @@ Circuit 3
 |  R2   |   0.01 mA                     |   0.13mA                         |0.03mA|
 |  Gain ($I_{C}/I_{B}$)   |   55 | 83.54 |93.33|
 
-![image](https://github.com/laurshack/BAE305-SP24-Lab3/blob/main/wiki_images/Lab3Graph2.JPG)
+| ![image](https://github.com/laurshack/BAE305-SP24-Lab3/blob/main/wiki_images/Lab3Graph2.JPG) |
+| :--: |
+| *Figure 6* |
+
 
 ### Part 2 - Motor Driving Circuits
 
