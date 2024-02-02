@@ -153,6 +153,7 @@ Circuit 3
 |  R2   |   0.01 mA                     |   0.13mA                         |
 |  Gain ($I_{C}/I_{B}$)   |   55 | 83.54 |
 
+![image](https://github.com/laurshack/BAE305-SP24-Lab3/blob/main/wiki_images/Lab3Graph.JPG)
 
 ### Part 2 - Motor Driving Circuits
 
