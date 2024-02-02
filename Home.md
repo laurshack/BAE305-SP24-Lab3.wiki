@@ -136,24 +136,24 @@ Circuit 2
 Circuit 3
 | Test Point     | Voltage (Dim LED) | Voltage (Bright LED) | Voltage (Midpoint 1) | Voltage (Midpoint 2) | Voltage (Midpoint 3) | 
 |:----------------:|:-------------------:|:--------------------:|:--------------------:|:--------------------:|:--------------------:|
-|     T1     | 4.999V     | 4.997V   |          
-|     T2     | 4.864V     | 2.026V   | 
-|     T3 ($V_{CE}$)     | 3.228V     | 0.149V   | 
+|     T1     | 4.999V     | 4.997V   |           
+|     T2     | 4.864V     | 2.026V   | 4.402V |
+|     T3 ($V_{CE}$)     | 3.228V     | 0.149V   | 2.688 V |
 |     T4     | 0V         | 0V       | 
-|     T5     | 0.547 V    | 0.628V   | 
-|     T6     | 0.555 V    | 0.743V   |  
+|     T5     | 0.547 V    | 0.628V   | 0.585V |
+|     T6     | 0.555 V    | 0.743V   | 0.585V |
 |            |            |          |
 |  **Component** | **Voltage Across (Dim LED)** | **Voltage Across (Bright LED)** | **Voltage Across (Midpoint 1)** | **Voltage Across (Midpoint 2)** | **Voltage Across (Midpoint 3)** | 
-|     R1 ($I_{C}$)        |   0.143V              |   2.962V                 |          
-|     LED1 ($I_{B}$)       |   1.635V              |   1.866V                 | 
-|     R2         |   0.006V              |   0.114V                 |
+|     R1 ($I_{C}$)        |   0.143V              |   2.962V                 |      0.599V|    
+|     LED1 ($I_{B}$)       |   1.635V              |   1.866V                 | 1.713V
+|     R2         |   0.006V              |   0.114V                 | 0.022V |
 |                |                             |                |  
 |       | **Current Through (Dim LED)** | **Current Through (Bright LED)** | **Current Through (Midpoint 1)** | **Current Through (Midpoint 2)** |**Current Through (Midpoint 3)** |
-|  LED1 |   0.55 mA                     |   10.86mA                        |
-|  R2   |   0.01 mA                     |   0.13mA                         |
-|  Gain ($I_{C}/I_{B}$)   |   55 | 83.54 |
+|  LED1 |   0.55 mA                     |   10.86mA                        |2.80mA|
+|  R2   |   0.01 mA                     |   0.13mA                         |0.03mA|
+|  Gain ($I_{C}/I_{B}$)   |   55 | 83.54 |93.33|
 
-![image](https://github.com/laurshack/BAE305-SP24-Lab3/blob/main/wiki_images/Lab3Graph.JPG)
+![image](https://github.com/laurshack/BAE305-SP24-Lab3/blob/main/wiki_images/Lab3Graph2.JPG)
 
 ### Part 2 - Motor Driving Circuits
 
